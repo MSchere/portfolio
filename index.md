@@ -3,10 +3,10 @@ title: Manuel R. Schere
 subtitle: Cypherpunk Engineer
 author: Manuel R. Schere
 author-url: "https://github.com/MSchere"
-date: 2026-05-28
+date: 2026-08-20
 lang: en
 toc-title: Contents
-version: v2.3
+version: v2.4
 ---
 
 ## About me
@@ -36,9 +36,8 @@ At my core, I'm driven by the transformative power of **disruptive technologies*
 
 - Research and implementation of **blockchain technologies** in the traditional financial system.
 
-- Reviewing **smart contracts** for tokenized asset emissions.
+- Review & approval of **smart contracts** for regulated tokenized asset emissions.
 
-- Typescript, Nest.js, Postgres, IBM Cloud, Docker, Kubernetes
 </details>
 
 <details>
