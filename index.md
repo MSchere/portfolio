@@ -20,7 +20,7 @@ At **ONYZE**, I lead technology for institutional digital asset infrastructure. 
 
 My route here has taken me through **banking reconciliation systems**, **Web3 marketplaces**, and **cyberintelligence tools** for European law enforcement. I still enjoy getting close to the code, but I get just as much energy from helping a team make sound technical decisions and ship systems that institutions can trust.
 
-I believe cryptography matters enormously in the current era because it changes who controls **money, identity, and data**. Bringing those properties into systems that institutions can operate responsibly is the challenge that keeps me learning.
+**Cryptography** changes who controls money, identity and data. Bringing those properties into systems that institutions can operate responsibly is the challenge that keeps me learning.
 
 I also help finance and technology leaders understand the practical value of **DLT** through the courses I have taught with SANFI and BME at the Madrid Stock Exchange in 2025 and 2026.
 
