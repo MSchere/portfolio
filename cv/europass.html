@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manuel Rodríguez Schere — CV</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; width: 210mm; height: 297mm; }
+    body {
+      color: #42474a;
+      font-family: "Segoe UI", "Noto Sans", Arial, sans-serif;
+      font-size: 8.2pt;
+      line-height: 1.3;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    a { color: inherit; text-decoration: none; }
+    .page { display: grid; grid-template-columns: 66mm 1fr; width: 210mm; min-height: 297mm; }
+    .sidebar {
+      background: #3c9a80;
+      color: #fff;
+      padding: 10mm 5mm 7mm;
+    }
+    .photo {
+      display: block;
+      width: 39mm;
+      height: 39mm;
+      margin: 0 auto 4mm;
+      object-fit: cover;
+      border: 1.2mm solid rgba(255,255,255,.95);
+      border-radius: 50%;
+    }
+    h1 {
+      margin: 0 0 1.5mm;
+      font-size: 16pt;
+      font-weight: 500;
+      line-height: 1.12;
+      text-align: center;
+      letter-spacing: .15px;
+    }
+    .identity {
+      margin: 0 0 7mm;
+      font-size: 9pt;
+      line-height: 1.35;
+      text-align: center;
+      color: #effff9;
+    }
+    .sidebar h2 {
+      margin: 5mm 0 2.5mm;
+      font-size: 11pt;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: .2px;
+    }
+    .sidebar p { margin: 0 0 2.5mm; }
+    .sidebar .label { display: block; margin-bottom: .5mm; font-weight: 650; color: #effff9; }
+    .sidebar a { text-decoration: underline; text-underline-offset: 1px; overflow-wrap: anywhere; }
+    main { padding: 8mm 8mm 3mm 7mm; }
+    main h2 {
+      margin: 0 0 3mm;
+      color: #555b5e;
+      font-size: 12pt;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: .25px;
+    }
+    section { margin-bottom: 3mm; }
+    .summary { margin: 0; font-size: 8.5pt; line-height: 1.38; }
+    .timeline { border-left: .35mm solid #79bcaa; padding-left: 5mm; margin-left: 1mm; }
+    .role { position: relative; margin-bottom: 2.8mm; }
+    .role:last-child { margin-bottom: 0; }
+    .role::before {
+      content: "";
+      position: absolute;
+      left: -6.65mm;
+      top: 1.1mm;
+      width: 2.7mm;
+      height: 2.7mm;
+      border-radius: 50%;
+      background: #3c9a80;
+    }
+    .company { font-size: 9pt; font-weight: 700; color: #343a3d; }
+    .location { font-weight: 400; color: #62686b; }
+    .job-title { margin-top: .7mm; font-size: 9.5pt; font-weight: 700; color: #454b4e; }
+    .date { margin: .4mm 0 1.1mm; color: #777d80; font-size: 7.5pt; }
+    .role p { margin: 0; }
+    ul { margin: 0; padding-left: 3.8mm; }
+    li { margin: 0 0 .7mm; padding-left: .4mm; }
+    li::marker { color: #3c9a80; }
+    .education { margin-bottom: 2.6mm; }
+    .education:last-child { margin-bottom: 0; }
+    .education h3 { margin: 0 0 .5mm; color: #3b4144; font-size: 8.8pt; }
+    .education p { margin: 0 0 .4mm; }
+    .skill-group { margin-bottom: 2mm; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .skill-group h3 { margin: 0 0 .5mm; color: #555b5e; font-size: 8pt; text-transform: uppercase; }
+    .skill-group p { margin: 0; font-size: 7.8pt; }
+    @media screen {
+      body { margin: 20px auto; box-shadow: 0 2px 18px rgba(0,0,0,.2); }
+    }
+    @media print {
+      html, body { height: 297mm; overflow: hidden; }
+      body { margin: 0; box-shadow: none; }
+      .page { height: 297mm; min-height: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <aside class="sidebar">
+      <img class="photo" src="profile.png" alt="Portrait of Manuel Rodríguez Schere">
+      <h1>Manuel Rodríguez<br>Schere</h1>
+      <p class="identity">Cypherpunk computer engineer<br>Head of Technology @ ONYZE</p>
+
+      <p><span class="label">Nationality</span>Spanish</p>
+      <p><span class="label">Location</span>Zaragoza, Spain</p>
+
+      <h2>Contact</h2>
+      <p><span class="label">Email</span><a href="mailto:manu_schere@proton.me">manu_schere@proton.me</a></p>
+      <p><span class="label">Website</span><a href="https://mschere.dev">mschere.dev</a></p>
+      <p><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/manu-schere">linkedin.com/in/manu-schere</a></p>
+      <p><span class="label">GitHub</span><a href="https://github.com/MSchere">github.com/MSchere</a></p>
+
+      <h2>Languages</h2>
+      <p><span class="label">Spanish</span>Native</p>
+      <p><span class="label">English</span>Full professional proficiency</p>
+
+      <h2>Additional training</h2>
+      <p><span class="label">McKinsey Forward Program</span>2025</p>
+      <p><span class="label">Blockchain &amp; Cryptocurrencies</span>C1b3rWall · 2021</p>
+    </aside>
+
+    <main>
+      <section>
+        <h2>About myself</h2>
+        <p class="summary">Cypherpunk computer engineer leading technology for regulated digital asset infrastructure. I combine hands-on blockchain experience with engineering leadership, security, and traditional financial systems. I care about what cryptography changes in the real world: who can hold assets, verify transactions, and control data.</p>
+      </section>
+
+      <section>
+        <h2>Work experience</h2>
+        <div class="timeline">
+          <article class="role">
+            <div class="company">ONYZE Digital Assets <span class="location">Madrid, Spain</span></div>
+            <div class="job-title">Head of Technology</div>
+            <div class="date">11/11/2024 – Present</div>
+            <ul>
+              <li>Lead engineering strategy, architecture, delivery, and team development for institutional digital asset infrastructure.</li>
+              <li>Lead developer and architect of ONYZE Stratos, an API platform that helps banks and financial institutions integrate digital asset services with their existing systems.</li>
+              <li>Manage and mentor the engineering team, and coordinate with product, legal, compliance, and operations on regulated product delivery.</li>
+              <li>Review smart contracts used in regulated tokenized asset issuance.</li>
+              <li>Contributed to the company-wide effort behind ONYZE’s CNMV authorization as a Crypto-Asset Service Provider under MiCA in December 2026.</li>
+            </ul>
+          </article>
+
+          <article class="role">
+            <div class="company">Byron Labs <span class="location">Madrid, Spain</span></div>
+            <div class="job-title">Senior Full-Stack Developer</div>
+            <div class="date">01/01/2024 – 11/11/2024</div>
+            <p>Built Vysion, a cyberintelligence platform used by European law enforcement for OSINT and dark web monitoring. Worked across TypeScript, Next.js, Python, FastAPI, Elasticsearch, and AWS in a five-person remote team.</p>
+          </article>
+
+          <article class="role">
+            <div class="company">Polygonal Mind <span class="location">Zaragoza, Spain</span></div>
+            <div class="job-title">Full-Stack Blockchain Developer</div>
+            <div class="date">01/09/2022 – 01/01/2024</div>
+            <p>Led blockchain development for VIPE, a marketplace for interoperable 3D avatars. Worked on smart contract architecture, frontend and backend integration, and Web3 products for external clients in a ten-person scrum team.</p>
+          </article>
+
+          <article class="role">
+            <div class="company">NWorld Advisory <span class="location">Madrid, Spain</span></div>
+            <div class="job-title">Consultant</div>
+            <div class="date">09/07/2021 – 01/09/2022</div>
+            <p>Developed back-office and reconciliation systems for wholesale banking at BBVA. Automated financial data workflows with Python and Pandas, and worked with two multidisciplinary teams.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Teaching & education</h2>
+        <div class="education">
+          <h3>Course Instructor <span class="location">SANFI / BME · 2025–2026</span></h3>
+          <p>Taught courses at the Madrid Stock Exchange: Formación continua de asesores; Experto en Criptoactivos y Finanzas Descentralizadas; and Mechanics of Market Operations.</p>
+        </div>
+        <div class="education">
+          <h3>Master’s Degree in Blockchain <span class="location">Universidad Europea · 2021–2022</span></h3>
+          <p>Smart contracts, EVM-compatible networks, blockchain node administration, and decentralized applications.</p>
+        </div>
+        <div class="education">
+          <h3>Bachelor’s Degree in Computer Engineering <span class="location">Universidad de Alcalá · 2017–2021</span></h3>
+          <p>Final project: ported Solar Orbiter EPD Instrument Control Unit software to FreeRTOS and RISC-V.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Skills</h2>
+        <div class="skill-group">
+          <h3>Leadership & financial systems</h3>
+          <p>Technical strategy | Software architecture | Team leadership | Cross-functional delivery | Digital asset custody | Tokenization | Banking integrations | Reconciliation</p>
+        </div>
+        <div class="skill-group">
+          <h3>Blockchain & DLT</h3>
+          <p>Ethereum and EVM | Solidity | Hardhat | Viem | ethers.js | IPFS | Hyperledger | Public-key cryptography | Self-sovereign identity</p>
+        </div>
+        <div class="skill-group">
+          <h3>Engineering</h3>
+          <p>TypeScript | Go | Python | Java | React and Next.js | NestJS | FastAPI | SQL | MongoDB | Elasticsearch</p>
+        </div>
+        <div class="skill-group">
+          <h3>Infrastructure</h3>
+          <p>AWS | GCP | Docker | Linux | GitHub Actions | Jenkins</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

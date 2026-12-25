@@ -1,106 +1,121 @@
 ---
-title: Manuel R. Schere
+title: Manu Schere
 subtitle: Cypherpunk Engineer
-author: Manuel R. Schere
+author: Manu Schere
 author-url: "https://github.com/MSchere"
-date: 2026-08-20
+date: 2026-12-25
 lang: en
 toc-title: Contents
-version: v2.4
+version: v2.5
+description: Cypherpunk engineer and Head of Technology at ONYZE. Engineering leadership, digital asset infrastructure, custody, tokenization, and blockchain systems.
 ---
 
 ## About me
 
-_Check my <a href="cv/europass.pdf" target="_blank">CV</a> or my <a href="https://github.com/MSchere" target="_blank">Github</a>_
+_Check my <a href="cv/europass.pdf" target="_blank">CV</a> or my <a href="https://github.com/MSchere" target="_blank">GitHub</a>_
 
-I'm a **cypherpunk computer engineer** passionate about **blockchain** and **web development**. My drive is to create **innovative solutions** that contribute to a rapidly evolving, ever-changing digital landscape.
+I'm a **cypherpunk computer engineer** working where **cryptography, software, and financial infrastructure** meet. I like building systems that change how people and institutions hold assets, send transactions, and control data.
 
-The dynamic nature of blockchain technology keeps me on my toes, constantly **learning** and **adapting**. This aligns perfectly with my love for **continuous growth** and discovery.
+At **ONYZE**, I lead technology for institutional digital asset infrastructure. My work covers architecture, engineering leadership, security, and the practical challenge of connecting blockchain systems with regulated finance.
 
-Beyond the world of code, I enjoy pumping iron at the gym, losing myself in a good book, exploring virtual worlds in video games and cherishing moments with family and friends.
+My route here has taken me through **banking reconciliation systems**, **Web3 marketplaces**, and **cyberintelligence tools** for European law enforcement. I still enjoy getting close to the code, but I get just as much energy from helping a team make sound technical decisions and ship systems that institutions can trust.
 
-My journey in tech has taken me through both **decentralized systems** and **traditional finance**, giving me a unique perspective on the potential for innovation in how we interact with **money** and **data**.
+I believe cryptography matters enormously in the current era because it changes who controls **money, identity, and data**. Bringing those properties into systems that institutions can operate responsibly is the challenge that keeps me learning.
 
-At my core, I'm driven by the transformative power of **disruptive technologies** and I'm excited to be part of a movement that's reshaping how we engage with the digital world, each other, and the concept of value itself.
+I also help finance and technology leaders understand the practical value of **DLT** through the courses I have taught with SANFI and BME at the Madrid Stock Exchange in 2025 and 2026.
+
+Away from the keyboard, I lift weights, lose myself in the pages of a good book, play video games, enjoy nature and spend time with family and friends.
 
 ## Studies and Experience
 
 <details>
-<summary>Head of Technology | <a href="https://onyze.com/es" target="_blank">ONYZE</a></summary>
-<p>*September 2024 - Ongoing*</p>
-- Head of the Engineering area at **ONYZE**, an industry-leading Spanish institutional **digital assets custodian**.
+<summary>Head of Technology | <a href="https://onyze.com" target="_blank">ONYZE</a></summary>
+<p>*November 2024 - Present*</p>
 
-- Responsible for taking strategic **technical decisions**, managing the development team and coordinating with other areas.
+- Lead the engineering function behind ONYZE's institutional **digital asset infrastructure**, covering technical strategy, architecture, delivery, and team leadership.
 
-- Leading developments from conceptualization to deployment, ensuring alignment with business goals and industry standards.
+- Contributed to the company-wide effort behind ONYZE's **CNMV authorization as a CASP under MiCA** in December 2026.
 
-- Research and implementation of **blockchain technologies** in the traditional financial system.
+- Lead developer and architect of **ONYZE Stratos**, an API platform that helps banks and financial institutions integrate digital asset services with their existing systems.
 
-- Review & approval of **smart contracts** for regulated tokenized asset emissions.
+- Manage and mentor the engineering team, and work with product, legal, compliance, and operations to turn institutional requirements into workable technical controls and processes.
 
+- Perform legal audits of **smart contracts** used in regulated tokenized asset issuance to validate compliance against Spanish ERIR requirements.
 </details>
 
 <details>
-<summary>Senior full-stack dev | <a href="https://byronlabs.io" target="_blank">Byron Labs</a></summary>
-<p>*January 2024 - September 2024*</p>
-- Design & development of the <a class="accent" href="https://vysion.ai" target="_blank">Vysion</a> platform, a **cyberintelligence** platform that allows organizations to monitor the **dark web** for threat detection and prevention.
+<summary>Senior full-stack developer | <a href="https://byronlabs.io" target="_blank">Byron Labs</a></summary>
+<p>*January 2024 - November 2024*</p>
 
-- Working in a small 5-person **remote team**.
+- Designed and built <a class="accent" href="https://vysion.ai" target="_blank">Vysion</a>, a **cyberintelligence platform** that helps European law enforcement agencies monitor darknets and investigate threats.
 
-- Typescript, Next.js, Python, FastApi, Selenium, Elasticsearch, AWS, Docker
+- Worked across the stack in a small five-person **remote team**, contributing to Vysion and adjacent intelligence products.
+
+- TypeScript, Next.js, Python, FastAPI, Selenium, Elasticsearch, AWS, Docker.
 </details>
 
 <details>
-<summary>Full-stack blockchain dev | <a href="https://www.linkedin.com/company/polygonal-mind" target="_blank">Polygonal Mind</a></summary>
+<summary>Full-stack blockchain developer | <a href="https://www.linkedin.com/company/polygonal-mind" target="_blank">Polygonal Mind</a></summary>
 <p>*September 2022 - January 2024*</p>
-- Development of the **Virtual Persona** project. A decentralized marketplace to buy, sell or create tokenized avatars ready for multiple metaverses and EVM-compatible blockchains.
 
-- Development of the CA-Marketplace **smart contract**, integration of frontend and backend systems with the supported chains.
+- Led blockchain development for **Virtual Persona**, a decentralized marketplace for tokenized avatars that works across multiple metaverses and EVM-compatible blockchains.
 
-- Development of **Web3** projects for external clients such as NFT collections and DAOs.
+- Developed the CA-Marketplace **smart contract** and integrated it with the platform's frontend, backend, and supported chains.
 
-- Worked in a 10-person **scrum team** on-site.
+- Built **Web3 projects** for external clients, including NFT collections and DAOs.
 
-- Hardhat, Solidity, Typescript, Ethers.js, Angular, Nest.js, OpenZeppelin, Next.js
+- Worked in a ten-person **scrum team** on-site.
+
+- Hardhat, Solidity, TypeScript, Ethers.js, Angular, NestJS, OpenZeppelin, Next.js.
 </details>
 
 <details>
 <summary>Consultant | <a href="https://n.world" target="_blank">NWorld</a></summary>
-<p>*September 2021 - August 2022*</p>
-- Development and maintenance of **wholesale banking systems** for BBVA, a multinational Spanish bank.
+<p>*September 2021 - September 2022*</p>
 
-- Wrote data reconciliation scripts using **Python** and the **Pandas** library.
+- Developed and maintained **wholesale banking systems** for BBVA.
 
-- Worked with 2 different multidisciplinary teams on-site.
+- Wrote **Python and Pandas** scripts to automate data reconciliation across financial workflows.
 
-- MySQL, Java, Kotlin, PHP, Python, Pandas
+- Worked with two multidisciplinary teams on-site.
+
+- MySQL, Java, Kotlin, PHP, Python, Pandas.
 </details>
 
 <details>
 <summary>Master's Degree in Blockchain | <a href="https://universidadeuropea.com/en" target="_blank">UEM</a></summary>
 <p>*2021 - 2022*</p>
-- Master's degree taken at **Universidad Europea de Madrid**, a prestigious private Spanish university.
 
-- Learned smart contract development using **Solidity** and deployment on various EVM-compatible blockchains such as Ethereum, Polygon and Avalanche.
+- Specialized in **smart contract development** with Solidity and deployment across EVM-compatible networks such as Ethereum, Polygon, and Avalanche.
 
-- Created and administered nodes of the main blockchain networks like Bitcoin, Ethereum and Hyperledger Fabric.
+- Created and administered nodes for networks including Bitcoin, Ethereum, and Hyperledger Fabric.
 
-- My final master's degree project was **Gastroo**, a Web3 Dapp that allows foodies to monetize their culinary content by embedding their recipes into NFTs.
+- Built **Gastroo** as my final project, a Web3 app that lets food creators monetize recipes through NFTs.
 </details>
 
 <details>
 <summary>Degree in Computer Engineering | <a href="https://uah.es/en" target="_blank">UAH</a></summary>
 <p>*2017 - 2021*</p>
-- Engineering degree taken at **Universidad de Alcalá**, a well-known Spanish public university.
 
-- The most challenging 4 years of my life, in which I developed **very varied projects**, some of which include a self-driving car controller, a custom compiler and a fast-food delivery app.
+- Worked on projects ranging from a self-driving car controller and a custom compiler to a food delivery app.
 
-- As my final degree project, I developed a prototype on FreeRTOS of the software run by the EPD ICU (a solar wind measuring device) onboard Solar Orbiter, a satellite launched by the **European Space Agency**.
+- For my final project, ported software from the Solar Orbiter EPD Instrument Control Unit to **FreeRTOS and RISC-V**, based on an instrument launched by the **European Space Agency**.
 </details>
 
 ## Skills
 
 <ul class="tree"><li><p style="margin: 0;">/dev/skills</p>
+
+* engineering-leadership
+    * technical-strategy
+    * software-architecture
+    * team-leadership
+    * cross-functional-delivery
+* financial-systems
+    * digital-asset-custody
+    * tokenization
+    * banking-integrations
+    * reconciliation
 * frontend
     * next.js
     * react
@@ -115,7 +130,9 @@ At my core, I'm driven by the transformative power of **disruptive technologies*
     * solidity
     * hardhat
     * viem
+    * ethers.js
     * ipfs
+    * hyperledger
 * databases
     * sql
     * mongodb
@@ -130,57 +147,63 @@ At my core, I'm driven by the transformative power of **disruptive technologies*
 
 ## Projects
 
-### ONYZE CaaS
+### ONYZE Stratos
 
-![](images/caas.png)
+<img src="images/stratos.png" alt="ONYZE Stratos Custodial Connect infrastructure" />
 
-_The ONYZE Crypto Core as a Service allows banks and financial institutions to integrate digital assets into their existing infrastructure through a simple API._
+_As Head of Technology, I lead the engineering work behind ONYZE Stratos. The API platform helps banks and financial institutions add digital asset services to their existing infrastructure, without building the entire stack themselves._
+
+### ONYZE Capital Markets
+
+<img src="images/capital-markets.jpg" alt="ONYZE Capital Markets dashboard" />
+
+_ONYZE Capital Markets gives financial institutions one place to manage cryptoasset portfolios, client holdings, and tokenized financial instruments. I worked on the platform’s architecture and helped define its scope._
 
 ### Tiponero
 
-![](images/tiponero.png)
+<img src="images/tiponero.png" alt="Tiponero payment engine" />
 
-_Private monero payment engine that allows creators and vendors to receive & track monero payments by generating a unique subaddress for each transaction._
+_A private Monero payment engine that lets creators and vendors receive and track payments through a unique subaddress for each transaction. A personal project that brings my interest in privacy and payment systems together._
 
 ### Vysion
 
-![](images/vysion.png)
+<img src="images/vysion.png" alt="Vysion cyberintelligence platform" />
 
-_Cyberintelligence platform used by organizations to monitor and analyze the dark web for threat intelligence._
+_A cyberintelligence platform used by organizations to monitor and analyze the dark web for threat intelligence. I contributed across the stack during my time at Byron Labs._
 
 ### Forbes Legacy Pass
 
-![](images/forbes.png)
+<img src="images/forbes.png" alt="Forbes Legacy Pass landing page" />
 
-_Landing page for the official Forbes Legacy Pass NFT collection._
+_I developed the complete landing page for the official Forbes Legacy Pass NFT collection._
 
 ### Virtual Persona
 
-![](images/vipe.png)
+<img src="images/vipe.png" alt="Virtual Persona marketplace" />
 
-_Web3 marketplace where tokenized avatars ready for multiple metaverses and blockchains can be created, bought or sold._
+_A Web3 marketplace where people can create, buy, and sell tokenized avatars for multiple metaverses and blockchains. I led its blockchain development and smart contract integration._
 
 ### CryptoAvatars
 
-![](images/ca.png)
+<img src="images/ca.png" alt="CryptoAvatars platform" />
 
-_Online toolset for tokenized & interoperable avatar creation & commercialization, ready for multiple metaverses and blockchains._
+_An online toolset for creating and commercializing tokenized, interoperable avatars across multiple metaverses and blockchains._
 
 ### ViBite
 
-![](images/vibite.png)
+<img src="images/vibite.png" alt="ViBite platform" />
 
-_Platform aggregator for homemade food delivery services._
+_A platform that aggregates homemade food delivery services._
 
 ### Gastroo
 
-![](images/gastroo.png)
+<img src="images/gastroo.png" alt="Gastroo application" />
 
-_Dapp that allows foodies to monetize their culinary content by creating NFTs with their recipes embedded into them._
+_An app that lets food creators monetize their culinary content by turning recipes into NFTs. Built as my final master's degree project._
 
 ## Contact
 
-My inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+If you're working on digital asset infrastructure or just want to talk digital privacy and code, my inbox is always open!
 
 <div style="display: flex; justify-content: center;">
 <a href="mailto:manu_schere@proton.me">

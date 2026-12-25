@@ -185,18 +185,30 @@ p {
     hyphens: auto;
 }
 
-p:has(> img) {
+p:has(> img),
+p:has(> a > img) {
     max-width: 720px;
     margin: 0 auto;
     aspect-ratio: 16 / 9;
     overflow: hidden;
 }
 
-p:has(> img) img {
+p:has(> img) img,
+p:has(> a > img) img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     filter: grayscale(100%);
+}
+
+p > a:has(> img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+p > a:has(> img) img {
+    display: block;
 }
 
 img,
